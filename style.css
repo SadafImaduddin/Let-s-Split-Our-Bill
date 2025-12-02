@@ -1,0 +1,107 @@
+body{
+    background-image: url('https://plus.unsplash.com/premium_photo-1719584882099-3169ef1babe7?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQxfHx8ZW58MHx8fHx8&auto=format&fit=crop&q=60&w=600');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.block{
+    border-radius: 40px;
+    width: 600px;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    color: rgb(15, 10, 10);  
+}
+
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    align-self: center;
+    color: rgba(249, 165, 224);
+    margin-top: 150px;
+}
+
+
+p{
+    margin-left: 100px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0; 
+    padding: 20px;
+    margin-left: 80px;
+}
+
+.input-wrap{
+    display: flex;
+    align-items: center;
+    border: 1px solid rgba(249, 165, 224);
+    padding: 8px 12px;
+    border-radius: 6px;
+    max-width: 200px;
+    margin-left: 100px;
+    gap: 10px;
+}
+
+.input-wrap input{
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size:  16px;
+    background: none;
+
+}
+
+.btn{
+    background-color: transparent;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 5px 15px 0 rgba(249, 165, 224, 1);
+    transition: 0.5s;
+    max-width: 230px;
+    margin-left: 100px;
+}
+
+.btn:hover {
+    transform: translate(0,-3px);
+    box-shadow: 0 20px 40px 0 rgba(249, 165, 224, 1);
+}
+
+#tip{
+    display: block;
+    padding: 8px 12px;
+    background-color: transparent;
+    border-radius: 6px;
+    border: none;
+    max-width: 230px;
+    margin-left: 100px;
+    box-shadow: 0 5px 15px 0 rgba(249, 165, 224, 1);
+    transition: 0.5s;
+}
+
+select{
+    font: inherit;
+}
+
+.totalAmountTopay{
+    display: flex;
+    margin-left: 110px;
+}
+
+.billSplit, .totalTip, .totalAmount{
+    margin: 10px;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(249, 165, 224);
+}

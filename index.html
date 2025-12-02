@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet"/>
+    <title>Document</title>
+</head>
+<body>
+    
+<div class="container">
+    <div class="block">
+        <h1>Let's Split Our Bill</h1>
+        <form >
+            <div class="input-wrap">
+                <span><i class="bi bi-currency-dollar"></i> </span>
+                <input class="bill" type="text" placeholder="bill">
+            </div>
+        
+            <div class="input-wrap">
+                <span><i class="bi bi-person"></i> </span> 
+                <input type="text" class="people" placeholder="How many people? ">
+            </div>
+        
+            <p>Add a tip</p>
+            <select id="tip" >
+                <option disabled>Select an option</option>            
+                <option value="0.30">Wow! 30%</option>
+                <option value="0.20">Good service! 20%</option>
+                <option value="0.10">it was OK! 10%</option>
+                <option selected value="0.00" >No tip!</option>
+            </select>
+            <button class="btn">Culculate</button>
+        </form>    
+        <div class="totalAmountTopay">
+            <div class="billSplit">
+                <h4>Bill</h4>
+                <span>$</span>
+                <span id="dividedBill"></span>
+                <span>per person</span>
+            </div>
+            <div class="totalTip">
+                <h4>Tip</h4>
+                <span>$</span>
+                <span id="dividedTip"></span>
+                <span>per person</span>
+            </div>
+            <div class="totalAmount">
+                <h4>Total</h4>
+                <span>$</span>
+                <span id="billandTip" ></span>
+                <span>per person</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="index.js"></script>
+</body>
+</html>
